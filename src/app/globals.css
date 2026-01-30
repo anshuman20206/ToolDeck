@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%; /* Deep Black */
+    --foreground: 210 20% 98%;
+
+    --card: 220 11% 19%; /* Royal Grey */
+    --card-foreground: 210 20% 98%; /* Light Text */
+
+    --popover: 0 0% 4%;
+    --popover-foreground: 210 20% 98%;
+
+    --primary: 16 100% 66%; /* Vibrant orange #FF7F50 */
+    --primary-foreground: 0 0% 0%; /* Black */
+
+    --secondary: 220 11% 19%; /* #2a2d34 */
+    --secondary-foreground: 210 20% 98%;
+
+    --muted: 220 11% 19%;
+    --muted-foreground: 210 20% 75%; /* Light Gray for descriptions */
+
+    --accent: 183 100% 72%; /* Electric blue #7DF9FF */
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 11% 29%; /* Lighter grey border */
+    --input: 220 11% 19%;
+    --ring: 16 100% 66%;
+
+    --radius: 0.8rem;
+  }
+
+  .dark {
+    /* Forcing dark mode */
+    --background: 0 0% 4%;
+    --foreground: 210 20% 98%;
+
+    --card: 220 11% 19%; /* Royal Grey */
+    --card-foreground: 210 20% 98%; /* Light Text */
+
+    --popover: 0 0% 4%;
+    --popover-foreground: 210 20% 98%;
+
+    --primary: 16 100% 66%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 220 11% 19%;
+    --secondary-foreground: 210 20% 98%;
+
+    --muted: 220 11% 19%;
+    --muted-foreground: 210 20% 75%; /* Light Gray for descriptions */
+
+    --accent: 183 100% 72%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 11% 29%; /* Lighter grey border */
+    --input: 220 11% 19%;
+    --ring: 16 100% 66%;
+
+    --radius: 0.8rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+}
